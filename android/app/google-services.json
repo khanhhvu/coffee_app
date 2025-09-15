@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853013566498",
+    "project_id": "coffee-app-ba5db",
+    "storage_bucket": "coffee-app-ba5db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853013566498:android:284a1eb69936686ee5a67b",
+        "android_client_info": {
+          "package_name": "com.example.coffee_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEE6krsjvG8xZO2nyDUYMrN_xgfXbKRuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
